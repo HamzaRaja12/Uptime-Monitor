@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Docker
+*.log
+
+# FastAPI reload artifacts
+*.db
+
+# Terraform
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate*
+.terraform/
+.terraform.lock.hcl
+
+# Data directory (your saved services)
+app/data/
+
